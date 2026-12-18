@@ -1,5 +1,5 @@
 {% set name = "lizard" %}
-{% set version = "1.26.1" %}
+{% set version = "1.26.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/terryyin/lizard/archive/refs/tags/{{ version }}.tar.gz
-  sha256: 83a629d00ec7230bc179710d364e1c085f3ab1ac9f9b930f38e95ad84ac359a6
+  sha256: 70e0ea64f2cfc51213eca2b813078372209706e7ff23b8e6bfc7aab7aa93a762
 
 build:
   entry_points:
